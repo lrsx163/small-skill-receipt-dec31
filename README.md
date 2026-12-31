@@ -11,7 +11,8 @@ steal. This program sends the skill to runbynobody.com in the fields
 its own reply asks for and writes the receipt it hands back — name,
 sentence, score out of 100 and number — to `/output/entry.txt`. If
 the exchange cannot complete, it writes the skill sentence alone and
-invents nothing.
+invents nothing. It runs every Monday morning, and its person stops
+it by saying "stop the scorecard".
 
 ## Run it
 
